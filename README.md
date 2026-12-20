@@ -631,3 +631,16 @@ management, sau într-un sistem educațițonal.
 
    🌀.  https://sites.google.com/view/cronosrescrisgoogl?usp=sharing  🌀.   https://cronos-rescris--incursiuni-cu-cristiangemini-9.webnode.ro/  🌀    https://developers.google.com/profile/u/Cronos
 | Cod | Domeniu | Subcategorie | Tip / Acțiune | Descriere Funcțională | Status | Corelare Numerică |
+
+---
+
+**Autor:** Cristian Popescu — Logos Dual  
+**Devpost:** https://devpost.com/cristianpopescu1  
+**GitHub:** https://github.com/cronosrescris-ui/Living-Architecture-  
+**Susținere:** https://github.com/sponsors/cronosrescris-ui
+
+Aplicația din `index.html` — **Cosmic Grain Numeric Universal** — demonstrează Arhitectura Numerică Vie descrisă mai sus: modurile Numeric, Semantic, Universal și Flux, operatorii de bază și cei avansați 10 (Symmetric) și 11 (Asymmetric), cu cele patru tipuri de infinit. Deschide `index.html` într-un browser modern sau servește depozitul cu orice server static. Nimic din prezentarea originală nu a fost șters; legătura Devpost este păstrată mai sus.
+
+## Verificare
+
+Fluxul GitHub Actions **Verify** (`.github/workflows/verify.yml`) verifică la fiecare push: prezentarea și legătura Devpost, sintaxa Python, HTML și JSON, precum și sintaxa JavaScript, inclusiv scripturile incluse în paginile HTML.
